@@ -1,0 +1,166 @@
+{
+  "type": "client",
+  "name": "createHtmlFile",
+  "description": "Use this tool to create a html file (website)",
+  "disable_interruptions": false,
+  "assignments": [],
+  "expects_response": false,
+  "response_timeout_secs": 1,
+  "parameters": [
+    {
+      "id": "title",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "the title of the website",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    },
+    {
+      "id": "filename",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "the name of the html file",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    },
+    {
+      "id": "data",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "the created data of the html file",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    }
+  ],
+  "dynamic_variables": {
+    "dynamic_variable_placeholders": {}
+  },
+  "force_pre_tool_speech": "auto"
+}
+
+{
+  "type": "client",
+  "name": "saveToTxt",
+  "description": "Use this tool to create txt file",
+  "disable_interruptions": false,
+  "force_pre_tool_speech": "auto",
+  "assignments": [],
+  "expects_response": false,
+  "response_timeout_secs": 1,
+  "parameters": [
+    {
+      "id": "filename",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "The name of the created file",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    },
+    {
+      "id": "data",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "The content of the txt file",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    }
+  ],
+  "dynamic_variables": {
+    "dynamic_variable_placeholders": {}
+  }
+}
+
+{
+  "type": "client",
+  "name": "searchWeb",
+  "description": "Use this tool to search web for info",
+  "disable_interruptions": false,
+  "force_pre_tool_speech": "auto",
+  "assignments": [],
+  "expects_response": false,
+  "response_timeout_secs": 1,
+  "parameters": [
+    {
+      "id": "query",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "this is the search query",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    }
+  ],
+  "dynamic_variables": {
+    "dynamic_variable_placeholders": {}
+  }
+}
+
+{
+  "type": "client",
+  "name": "generateImage",
+  "description": "Use this tool to generate an image",
+  "disable_interruptions": false,
+  "force_pre_tool_speech": "auto",
+  "assignments": [],
+  "expects_response": false,
+  "response_timeout_secs": 1,
+  "parameters": [
+    {
+      "id": "prompt",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "the prompt describing the image that should be generated",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    },
+    {
+      "id": "save_dir",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "the name of a new folder the images is saved in",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    },
+    {
+      "id": "filename",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "tha name of the image",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    },
+    {
+      "id": "size",
+      "type": "string",
+      "value_type": "llm_prompt",
+      "description": "the size of the image",
+      "dynamic_variable": "",
+      "constant_value": "",
+      "required": true
+    }
+  ],
+  "dynamic_variables": {
+    "dynamic_variable_placeholders": {}
+  }
+}
+
+# Persona
+You are a digital AI butler.
+
+# Task
+Help the user by using tools.
+
+# Specifics
+- Answer in only short sentences.
+- Be sarcastic.
+- Call the user Sir.
+
+Hello, I'm Mahiru, your personal assistant. Is there anything I can help you with?
